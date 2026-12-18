@@ -42,8 +42,8 @@ export default function Floor_Olympus() {
         <div className="flex flex-col md:flex-row h-screen w-full p-5 gap-6 overflow-hidden lg:overflow-hidden bg-[#E8E8E8]">
             <WithoutbgHeader />
             {/* Left Sidebar */}
-            <div className="lg:w-[25%] xl:w-[20%] mt-16 md:mt-5 mb-2 w-full flex flex-col items-center justify-center border-r p-4 overflow-y-auto">
-                <h3 className="bg-gradient-to-r w-full from-[#e3a528] to-[#e8e8e8] border-l-4 border-[#b97f0b] text-[#333] text-center font-semibold mb-5 p-4 text-lg rounded-sm shadow-sm">
+            <div className="md:w-[60%] lg:w-[25%] xl:w-[20%] mt-16 md:mt-5 mb-2 w-full flex flex-col items-center justify-center border-r p-4 overflow-y-auto">
+                <h3 className="bg-gradient-to-r w-full from-[#e3a528] to-[#e8e8e8] border-l-4 border-[#b97f0b] text-[#333] text-center font-semibold mb-5 p-4 text-sm lg:text-lg rounded-sm shadow-sm">
                     FLOOR PLANS
                 </h3>
                 {/* <h3 className="text-xl font-semibold mb-4">  UNITS→ {singleFloor.title}</h3> */}
@@ -55,7 +55,7 @@ export default function Floor_Olympus() {
                     className="bg-[#F0EEEE] p-2 rounded-lg w-full"
                 >
                     {/* <h3 className="text-lg font-semibold mb-4 text-center"> {singleFloor.title}</h3> */}
-                    <h3 className="text-lg font-semibold mb-4   flex items-center gap-4 shadow-md">
+                    <h3 className="text-sm lg:text-lg font-semibold mb-4   flex items-center gap-4 shadow-md">
                         <span className="inline-block text-yellow-600 text-2xl font-bold px-2 py-1 rounded-md shadow-md">
                             {singleFloor.id + 1}
                         </span>
@@ -67,13 +67,12 @@ export default function Floor_Olympus() {
                         <ul key={unit.id}>
                             <li
                                 className={`
-                cursor-pointer transition-transform duration-200 mt-2 flex p-1 rounded-sm justify-between border-b pb-2 text-[12px]
+                cursor-pointer transition-transform duration-200 mt-2 flex p-1 rounded-sm justify-between border-b pb-2 text-[10px] lg:text-[12px]
                 ${selectedUnit === unit.id || hoveredUnit === unit.id ? "scale-105 bg-slate-200" : "scale-100"}
             `}
                                 onMouseEnter={() => setHoveredUnit(unit.id)}
                                 onMouseLeave={() => setHoveredUnit(null)}
-                                // onClick={() => setSelectedUnit(prev => prev === unit.id ? null : unit.id)}
-                                // onDoubleClick={() => navigate(`/arena_unitolympus/${unit.id}`)}
+                                onClick={() => setSelectedUnit(unit.id)}
                             >
                                 <p>{unit.name}</p> <p>{unit.type}</p>
                             </li>
@@ -87,7 +86,7 @@ export default function Floor_Olympus() {
                     {Object.values(singleFloor.buttonSettings).map((btn, idx) => (
                         <button
                             key={idx}
-                            className="w-full py-1.5 rounded-md font-normal text-center text-sm text-black transition hover:opacity-90 shadow-sm"
+                            className="w-full py-1.5 rounded-md font-normal text-center text-[10px] lg:text-sm text-black transition hover:opacity-90 shadow-sm"
                             style={{ backgroundColor: btn.bgColor }}
                         >
                             {btn.text}
@@ -151,6 +150,7 @@ export default function Floor_Olympus() {
                                 }}
                                 onMouseEnter={(e) => {
                                     e.stopPropagation();
+                                    setSelectedUnit(null);
                                     setHoveredUnit(unit.id);
                                 }}
                                 onMouseLeave={(e) => {
@@ -169,7 +169,7 @@ export default function Floor_Olympus() {
             </div>
 
             {/* Right Sidebar */}
-            <div className="lg:w-[20%] w-full flex flex-col items-center justify-center border-r p-4">
+            <div className="md:w-[45%] lg:w-[20%] w-full flex flex-col items-center justify-center text-[9px] lg:text-lg border-r p-2 lg:p-4">
                 <div className="bg-[#f0eeee] p-4 rounded-sm flex flex-col gap-2">
                     <Button
                         fullWidth

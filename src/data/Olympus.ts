@@ -391,7 +391,7 @@ export const floors = [
             {
                 id: 105,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -449,7 +449,7 @@ export const floors = [
             {
                 id: 106,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -881,7 +881,7 @@ export const floors = [
             {
                 id: 205,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -939,7 +939,7 @@ export const floors = [
             {
                 id: 206,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -1371,7 +1371,7 @@ export const floors = [
             {
                 id: 305,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -1429,7 +1429,7 @@ export const floors = [
             {
                 id: 306,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -1861,7 +1861,7 @@ export const floors = [
             {
                 id: 405,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -1919,7 +1919,7 @@ export const floors = [
             {
                 id: 406,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -2350,7 +2350,7 @@ export const floors = [
             {
                 id: 505,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -2408,7 +2408,7 @@ export const floors = [
             {
                 id: 506,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -2839,7 +2839,7 @@ export const floors = [
             {
                 id: 605,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -2897,7 +2897,7 @@ export const floors = [
             {
                 id: 606,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -3328,7 +3328,7 @@ export const floors = [
             {
                 id: 805,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -3386,7 +3386,7 @@ export const floors = [
             {
                 id: 806,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -3817,7 +3817,7 @@ export const floors = [
             {
                 id: 905,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -3875,7 +3875,7 @@ export const floors = [
             {
                 id: 906,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -4306,7 +4306,7 @@ export const floors = [
             {
                 id: 1005,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -4364,7 +4364,7 @@ export const floors = [
             {
                 id: 1006,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -4795,7 +4795,7 @@ export const floors = [
             {
                 id: 1105,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -4853,7 +4853,7 @@ export const floors = [
             {
                 id: 1106,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -5284,7 +5284,7 @@ export const floors = [
             {
                 id: 1305,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -5342,7 +5342,7 @@ export const floors = [
             {
                 id: 1306,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -5772,7 +5772,7 @@ export const floors = [
             {
                 id: 1405,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -5830,7 +5830,7 @@ export const floors = [
             {
                 id: 1406,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -6261,7 +6261,7 @@ export const floors = [
             {
                 id: 1505,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -6319,7 +6319,7 @@ export const floors = [
             {
                 id: 1506,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -6750,7 +6750,7 @@ export const floors = [
             {
                 id: 1605,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -6808,7 +6808,7 @@ export const floors = [
             {
                 id: 1606,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -7238,7 +7238,7 @@ export const floors = [
             {
                 id: 1805,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -7296,7 +7296,7 @@ export const floors = [
             {
                 id: 1806,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -7726,7 +7726,7 @@ export const floors = [
             {
                 id: 1905,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -7784,7 +7784,7 @@ export const floors = [
             {
                 id: 1906,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -8215,7 +8215,7 @@ export const floors = [
             {
                 id: 2005,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -8273,7 +8273,7 @@ export const floors = [
             {
                 id: 2006,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -8703,7 +8703,7 @@ export const floors = [
             {
                 id: 2105,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -8761,7 +8761,7 @@ export const floors = [
             {
                 id: 2106,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -9192,7 +9192,7 @@ export const floors = [
             {
                 id: 2305,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -9250,7 +9250,7 @@ export const floors = [
             {
                 id: 2306,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -9681,7 +9681,7 @@ export const floors = [
             {
                 id: 2405,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -9739,7 +9739,7 @@ export const floors = [
             {
                 id: 2406,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -10170,7 +10170,7 @@ export const floors = [
             {
                 id: 2505,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -10228,7 +10228,7 @@ export const floors = [
             {
                 id: 2506,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -10659,7 +10659,7 @@ export const floors = [
             {
                 id: 2605,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -10717,7 +10717,7 @@ export const floors = [
             {
                 id: 2606,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -11147,7 +11147,7 @@ export const floors = [
             {
                 id: 2805,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -11205,7 +11205,7 @@ export const floors = [
             {
                 id: 2806,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -11636,7 +11636,7 @@ export const floors = [
             {
                 id: 2905,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -11694,7 +11694,7 @@ export const floors = [
             {
                 id: 2906,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -12126,7 +12126,7 @@ export const floors = [
             {
                 id: 3005,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -12184,7 +12184,7 @@ export const floors = [
             {
                 id: 3006,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -12615,7 +12615,7 @@ export const floors = [
             {
                 id: 3105,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -12673,7 +12673,7 @@ export const floors = [
             {
                 id: 3106,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -13103,7 +13103,7 @@ export const floors = [
             {
                 id: 3305,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -13161,7 +13161,7 @@ export const floors = [
             {
                 id: 3306,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -13592,7 +13592,7 @@ export const floors = [
             {
                 id: 3405,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -13650,7 +13650,7 @@ export const floors = [
             {
                 id: 3406,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -14081,7 +14081,7 @@ export const floors = [
             {
                 id: 3505,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -14139,7 +14139,7 @@ export const floors = [
             {
                 id: 3506,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -14570,7 +14570,7 @@ export const floors = [
             {
                 id: 3605,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -14628,7 +14628,7 @@ export const floors = [
             {
                 id: 3606,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -15060,7 +15060,7 @@ export const floors = [
             {
                 id: 3805,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -15118,7 +15118,7 @@ export const floors = [
             {
                 id: 3806,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -15548,7 +15548,7 @@ export const floors = [
             {
                 id: 3905,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -15606,7 +15606,7 @@ export const floors = [
             {
                 id: 3906,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -16036,7 +16036,7 @@ export const floors = [
             {
                 id: 4005,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -16094,7 +16094,7 @@ export const floors = [
             {
                 id: 4006,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -16523,7 +16523,7 @@ export const floors = [
             {
                 id: 4105,
                 name: "Unit No-5",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -16581,7 +16581,7 @@ export const floors = [
             {
                 id: 4106,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -17018,7 +17018,7 @@ export const floors = [
             {
                 id: 706,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -17096,7 +17096,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -17107,7 +17107,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -17459,7 +17458,7 @@ export const floors = [
             {
                 id: 1206,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -17537,7 +17536,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -17548,7 +17547,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -17900,7 +17898,7 @@ export const floors = [
             {
                 id: 1706,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -17978,7 +17976,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -17989,7 +17987,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -18341,7 +18338,7 @@ export const floors = [
             {
                 id: 2206,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -18419,7 +18416,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -18430,7 +18427,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -18783,7 +18779,7 @@ export const floors = [
             {
                 id: 2706,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -18861,7 +18857,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -18872,7 +18868,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -19225,7 +19220,7 @@ export const floors = [
             {
                 id: 3206,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -19303,7 +19298,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -19314,7 +19309,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
@@ -19667,7 +19661,7 @@ export const floors = [
             {
                 id: 3706,
                 name: "Unit No-6",
-                type: "2BHK",
+                type: "2 BHK",
                 size: "1400 sq.ft",
                 hoverColor: "rgba(0, 255, 229, 0.4)",
 
@@ -19745,7 +19739,7 @@ export const floors = [
                     { id: 3, name: "Balcony", size: "6'0'' x 4'0''", polygon: "601,1149,588,1263,588,1316,577,1403,951,1398,959,1308,961,1255,1025,1258,1030,1141" },
                     { id: 4, name: "Bedroom", size: "10'0'' x 12'0''", polygon: "1102,651,1628,651,1639,1146,1075,1146" },
                     { id: 5, name: "Toilet", size: "7'6'' x 4'8''", polygon: "1078,354,1464,349,1470,516,1067,516" },
-                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1774,943,2198,940,2220,1070,2230,1126,2246,1211,1788,1211" },
+                    { id: 6, name: "Balcony", size: "7'0'' x 4'0''", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
                     { id: 7, name: "Walk-through Area", size: "3'10' x 3'3''", polygon: "1112,529,1107,653,1327,656,1332,526" },
                     { id: 8, name: "Passage", size: "3'10'' x 3'3''", polygon: "1327,524,1324,651,1491,653,1485,521" },
@@ -19756,7 +19750,6 @@ export const floors = [
                     { id: 11, name: "Kitchen", size: "8'0'' x 10'0''", polygon: "2134,513,2555,518,2648,908,2200,913" },
                     { id: 12, name: "Utility", size: "5'5'' x 3'10'", polygon: "2227,913,2256,1093,2579,1083,2539,908" },
 
- { id: 13, name: "Balcony", size: "7'0'' x 4'0'", polygon: "1697,1043,1708,1255,1724,1255,1724,1292,2126,1289,2116,1210,2126,1157,2105,1043" },
 
 
 
