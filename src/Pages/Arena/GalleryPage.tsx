@@ -309,7 +309,7 @@ export default function GalleryPage() {
           <div className="absolute bottom-10  bg-white/10 backdrop-blur-md rounded-full px-10 py-3 shadow-black rounded-full shadow-lg">
             {/* Back Button */}
             <button
-              onClick={() => setCurrentIndex((prev) => (prev - 1) % images.length)}
+              onClick={() => setCurrentIndex((prev) => (prev - 1 + images.length) % images.length)}
 
               className="text-white text-3xl hover:scale-110 transition"
             >

@@ -182,11 +182,14 @@ export default function GoldenWillowsLayout() {
                     >
                         ✕ Close
                     </button>
-                    <iframe
-                        src="https://fast.wistia.net/embed/iframe/tc3gj6wsb0?videoFoam=true&autoplay=1&muted=1&playbar=false"
-
-                        className="w-[85%] h-full"
-                        allow="autoplay; fullscreen"
+                    {/* Offline copy of Wistia video tc3gj6wsb0 */}
+                    <video
+                        src="/media/videos/Golden_Willows/Golden_Willows_Walkthrough.mp4"
+                        autoPlay
+                        muted
+                        playsInline
+                        controls
+                        className="w-[85%] h-full object-contain"
                     />
 
                 </div>

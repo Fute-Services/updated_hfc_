@@ -7,14 +7,14 @@ export default function Arena_Walkthrough() {
 
       {/* Wistia Video Wrapper */}
       <div className="w-full h-full max-h-screen flex justify-center items-center">
-        <iframe
-          src="https://fast.wistia.net/embed/iframe/npwd8k3xfh.html"
-          title="Wistia Video"
-          allow="autoplay; fullscreen; picture-in-picture"
-          allowFullScreen
-          frameBorder="0"
-          scrolling="no"
-          className="w-full h-full max-h-screen"
+        {/* Offline copy of Wistia video npwd8k3xfh */}
+        <video
+          src="/media/videos/Arena/Arena_Walkthrough.mp4"
+          title="Arena Walkthrough"
+          controls
+          playsInline
+          preload="metadata"
+          className="w-full h-full max-h-screen object-contain bg-black"
         />
       </div>
 

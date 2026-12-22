@@ -10,14 +10,29 @@ interface PureSliderProps {
 export default function PureSlider({ slides = [], interval = 3800 }: PureSliderProps) {
     const [index, setIndex] = useState(0);
     const [paused, setPaused] = useState(false);
-    const videoRef = useRef<HTMLIFrameElement>(null);
+    const videoRef = useRef<HTMLIFrameElement | HTMLVideoElement>(null);
+
+    // Local (offline) video slide: pause it when another slide is shown, restart it when it comes back
+    useEffect(() => {
+        const v = videoRef.current;
+        if (!(v instanceof HTMLVideoElement)) return;
+        if (index !== 0) v.pause();
+        else v.currentTime = 0;
+    }, [index]);
 
     useEffect(() => {
         if (paused) return;
 
         let timer: any;
 
-
+        // Local (offline) video slide: play from the start and move on when it ends
+        if (index === 0 && videoRef.current instanceof HTMLVideoElement) {
+            const video = videoRef.current;
+            const onEnded = () => setIndex((prev) => (prev + 1) % slides.length);
+            video.addEventListener("ended", onEnded);
+            video.play().catch(() => { /* autoplay blocked - user can press play */ });
+            return () => video.removeEventListener("ended", onEnded);
+        }
 
         if (index === 0 && videoRef.current) {
             const iframe = videoRef.current;

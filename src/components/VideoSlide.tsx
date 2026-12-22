@@ -1,15 +1,17 @@
 import  { forwardRef } from "react";
 
-const VideoSlide = forwardRef<HTMLIFrameElement>((props, ref) => (
-  <iframe
+// Offline copy of Wistia video gjqpm13f05
+const VideoSlide = forwardRef<HTMLVideoElement>((props, ref) => (
+  <video
     ref={ref}
-    src="https://fast.wistia.net/embed/iframe/gjqpm13f05?videoFoam=true&autoplay=true"
-    allowTransparency={true}
-    frameBorder="0"
-    scrolling="no"
-    allowFullScreen
-    style={{ width: "100%", height: "650px" }}
-    title="Wistia Video"
+    src="/media/videos/Club_House/Club_House_Video.mp4"
+    autoPlay
+    muted
+    playsInline
+    controls
+    preload="metadata"
+    style={{ width: "100%", height: "650px", objectFit: "contain", background: "#000" }}
+    title="Club House Video"
     {...props}
   />
 ));

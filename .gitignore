@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Offline media (videos, 360 tours) - linked from outside the repo, see scripts/link-media.mjs
+public/media
+arena_dist.zip
+public/elena
+public/ebony
+public/golden-willows
+
+# Internal documents (not part of the site)
+docs/

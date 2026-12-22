@@ -22,15 +22,19 @@ export default function VideoPreview() {
             overflow: "hidden",
           }}
         >
-          <iframe
-            src="https://fast.wistia.net/embed/iframe/uhlrcyrlsv?seo=false&videoFoam=true&autoplay=1&muted=1&playbar=false"
-            title="Wistia Video"
-            allow="autoplay; fullscreen"
-            allowFullScreen
+          <video
+            src="/media/videos/Golden_Willows/Golden_Willows_Project_Status_Timelapse.mp4"
+            title="Golden Willows Project Status Timelapse"
+            autoPlay
+            muted
+            playsInline
+            controls
             style={{
               width: "100%",
               height: "100%",
               border: "0",
+              objectFit: "contain",
+              background: "#000",
             }}
           />
         </div>

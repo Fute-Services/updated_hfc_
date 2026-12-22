@@ -1,1 +1,5 @@
-/*    /index.html   200
+# Elena, Ebony and Golden Willows are separate single-page apps inside this site
+/elena/*            /elena/index.html            200
+/ebony/*            /ebony/index.html            200
+/golden-willows/*   /golden-willows/index.html   200
+/*                  /index.html                  200

@@ -23,15 +23,19 @@ export default function LocationPage_Gold() {
             overflow: "hidden",
           }}
         >
-          <iframe
-            src="https://fast.wistia.net/embed/iframe/nxzj4cbvyh?videoFoam=true&autoplay=1&muted=1&playbar=false"
-            title="Wistia Video"
-            allow="autoplay; fullscreen"
-            allowFullScreen
+          <video
+            src="/media/videos/Golden_Willows/Golden_Willows_Location_Map.mp4"
+            title="Golden Willows Location Map"
+            autoPlay
+            muted
+            playsInline
+            controls
             style={{
               width: "100%",
               height: "100%",
               border: "0",
+              objectFit: "contain",
+              background: "#000",
             }}
           />
         </div>

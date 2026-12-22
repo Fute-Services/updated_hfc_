@@ -15,8 +15,14 @@ import { BrowserRouter } from 'react-router-dom'
 
 
 
+import OfflinePanel from './offline/OfflinePanel'
+import { registerServiceWorker } from './offline/offlineStore'
+
+registerServiceWorker()
+
 createRoot(document.getElementById('root')!).render(
   <BrowserRouter>
     <App />
+    <OfflinePanel />
   </BrowserRouter>,
 )

@@ -39,13 +39,24 @@ const videoMap: Record<VideoKey, string> = {
     { id: 'Certification', label: 'IT Infra' },
   ];
 
-  const getVimeoSrc = (id: VideoKey): string => {
-    const videoData = videoMap[id];
-    if (!videoData) return '';
+  // Offline copies of the Vimeo videos above (same videos, stored in the app)
+  const localVideo: Record<VideoKey, string> = {
+    Default: "Quality_Default.mp4",
+    Process: "Quality_Construction_Process.mp4",
+    Materials: "Quality_Leakage_Proofing.mp4",
+    Standard: "Quality_MEP.mp4",
+    Testing: "Quality_Testing.mp4",
+    Certification: "Quality_Certification.mp4",
+  };
+  void videoMap;
 
-    const [videoId, hash] = videoData.split('/');
-    // Use background=0 to ensure the control bar is visible and interactive
-    return `https://player.vimeo.com/video/${videoId}?h=${hash}&autoplay=1&controls=1&muted=0&title=0&byline=0&portrait=0&background=0`;
+  // Play with sound like Vimeo did; if the browser blocks sound, start muted instead
+  const startPlayback = (v: HTMLVideoElement | null) => {
+    if (!v) return;
+    v.play().catch(() => {
+      v.muted = true;
+      v.play().catch(() => {});
+    });
   };
   return (
     <div className="relative h-screen w-screen overflow-hidden bg-black text-white">
@@ -53,15 +64,15 @@ const videoMap: Record<VideoKey, string> = {
 
       {/* 1. Dynamic Video Container */}
       <div className="absolute inset-0 z-0 flex items-center justify-center">
-        <iframe
+        <video
           key={activeTab}
-          src={getVimeoSrc(activeTab)}
+          ref={startPlayback}
+          src={`/media/videos/Arena/${localVideo[activeTab]}`}
           // Adjusted class: We use aspect-video to ensure the control bar stays within view
           // and h-full/w-full to make sure it doesn't bleed off the screen edges.
-          className="w-full aspect-video max-h-[87vh] z-0"
-          frameBorder="0"
-          allow="autoplay; fullscreen; picture-in-picture"
-          allowFullScreen
+          className="w-full aspect-video max-h-[87vh] z-0 object-contain bg-black"
+          controls
+          playsInline
           title="Quality Video Content"
         />
 

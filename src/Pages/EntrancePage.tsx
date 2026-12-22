@@ -9,7 +9,8 @@ export default function EntrancePage() {
             <div className="relative w-screen h-screen ">
                 <iframe
                     // src="pano/pano1/index.html"
-                    src="https://futeservices.com/25-26/V2/VR_10/index.html"
+                    // src="https://futeservices.com/25-26/V2/VR_10/index.html"
+                    src="/media/tours/Entrance_360_Tour_VR10/index.html"
                     className="w-full h-full border-0 z-[4000]" // prevents iframe from blocking clicks
                     title="Pano2VR Tour"
                 ></iframe>
@@ -22,16 +23,19 @@ export default function EntrancePage() {
                          <button className="bg-white/80 text-gray-800/90 
                          hover:text-black text-[14px] px-3 py-2 font-bold 
                          rounded-lg hover:bg-white transition-all duration-300">
-                            <Link to="https://elena.futeservices.in">ELENA</Link></button>
+                            {/* <Link to="https://elena.futeservices.in">ELENA</Link> */}
+                            <a href="/elena/">ELENA</a></button>
                         <button className="bg-white/80 text-gray-800/90 hover:text-black text-[14px] px-3 py-2 font-bold rounded-lg hover:bg-white transition-all duration-300">
-                            <Link to="https://ebony.futeservices.in">
+                            {/* <Link to="https://ebony.futeservices.in">EBONY</Link> */}
+                            <a href="/ebony/">
                                 EBONY
-                            </Link>
+                            </a>
                         </button>
                         <button className="bg-white/80 text-gray-800/90 hover:text-black text-[14px] px-3 py-2 font-bold rounded-lg hover:bg-white transition-all duration-300">
                             {/* <Link to="https://hiranandanigoldenwillows.futeservices.in">GOLDEN WILLOWS</Link> */}
                             {/* <Link to="/goldenwillows">GOLDEN WILLOWS</Link>  */}
-                            <Link to="https://hiranandanigoldenwillows.com">GOLDEN WILLOWS</Link>
+                            {/* <Link to="https://hiranandanigoldenwillows.com">GOLDEN WILLOWS</Link> */}
+                            <a href="/golden-willows/">GOLDEN WILLOWS</a>
 
                         </button>
                         <button className="bg-white/80 text-gray-800/90 hover:text-black text-[14px] px-3 py-2 font-bold rounded-lg hover:bg-white transition-all duration-300">

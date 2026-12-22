@@ -7,14 +7,14 @@ export default function Arena_Quality() {
    
          {/* Wistia Video Wrapper */}
          <div className="w-full h-full max-h-screen flex justify-center items-center">
-           <iframe
-             src="https://fast.wistia.net/embed/iframe/7endp743th.html"
-             title="Wistia Video"
-             allow="autoplay; fullscreen; picture-in-picture"
-             allowFullScreen
-             frameBorder="0"
-             scrolling="no"
-             className="w-full h-full max-h-screen"
+           {/* Offline copy of Wistia video 7endp743th */}
+           <video
+             src="/media/videos/Arena/Arena_Quality.mp4"
+             title="Arena Quality"
+             controls
+             playsInline
+             preload="metadata"
+             className="w-full h-full max-h-screen object-contain bg-black"
            />
          </div>
    

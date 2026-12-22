@@ -7,7 +7,8 @@ const Location360 = () => {
   return (<>
     <iframe
       // src="https://view.pixeldo.com/HiranandaniFortuneCity/"
-       src="https://futeservices.com/26-27/Hiranadani/HFC/index.html" 
+      // src="https://futeservices.com/26-27/Hiranadani/HFC/index.html"
+       src="/media/tours/Location_360_Tour_HFC/index.html"
       title="360 View"
       className="w-screen h-screen border-none"
       allowFullScreen

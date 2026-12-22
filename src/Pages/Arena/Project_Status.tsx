@@ -5,14 +5,17 @@ export default function Project_Status() {
   <Go_BackButton/>
     <div className="w-full h-screen bg-black">
       <div className="relative w-full h-full">
-        <iframe
-          src="https://player.vimeo.com/video/1185851711?h=bc96a327df&autoplay=1&muted=1&loop=1&controls=1"
-          className="w-full h-full"
-          frameBorder="0"
-          allow="autoplay; fullscreen; picture-in-picture"
-          allowFullScreen
-          title="Vimeo Video"
-        ></iframe>
+        {/* Offline copy of Vimeo video 1185851711 */}
+        <video
+          src="/media/videos/Arena/Arena_Project_Status.mp4"
+          className="w-full h-full object-contain bg-black"
+          autoPlay
+          muted
+          loop
+          controls
+          playsInline
+          title="Project Status"
+        />
       </div>
     </div>
     </>
