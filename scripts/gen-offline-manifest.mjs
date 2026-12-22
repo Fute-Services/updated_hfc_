@@ -7,6 +7,8 @@ import path from 'node:path';
 const DIST = path.resolve(process.argv[2] || 'dist'); // build folder (default dist/)
 const OUT = path.join(DIST, 'offline-manifest.json');
 const SKIP = new Set(['offline-manifest.json', 'sw.js', '_redirects']);
+// host config files: never served to browsers (IIS / Apache / Netlify), so never downloaded
+const SKIP_NAME = new Set(['_redirects', '.htaccess', 'web.config', '_headers', 'vercel.json']);
 const SKIP_EXT = /\.(txt|md|map)$/i;
 
 function hashFile(file) {
@@ -26,7 +28,7 @@ const files = [];
     const st = fs.statSync(full); // follows links
     if (st.isDirectory()) { walk(full); continue; }
     const rel = path.relative(DIST, full).split(path.sep).join('/');
-    if (SKIP.has(rel) || SKIP_EXT.test(rel)) continue;
+    if (SKIP.has(rel) || SKIP_NAME.has(e.name.toLowerCase()) || SKIP_EXT.test(rel)) continue;
     // encode the way browsers encode request paths (spaces etc.), so cache keys match the real requests
     const u = '/' + rel.split('/').map((s) => encodeURI(s).replace(/#/g, '%23').replace(/\?/g, '%3F')).join('/');
     files.push({ u, s: st.size, r: hashFile(full) });

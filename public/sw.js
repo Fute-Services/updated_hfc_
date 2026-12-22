@@ -126,7 +126,10 @@ function saveCopy(request, res) {
   // an SPA fallback page (index.html) answered for a missing file must not be stored as that file
   if (request.mode !== 'navigate' && type.includes('text/html') && !/\.html?$/i.test(url.pathname)) return;
   const copy = res.clone();
-  caches.open(CACHE).then((c) => c.put(keyOf(url), copy)).catch(() => {});
+  // read the copy completely before storing (storing a live network stream can stall on HTTP/2 hosts)
+  copy.blob()
+    .then((body) => caches.open(CACHE).then((c) => c.put(keyOf(url), new Response(body, { status: 200, headers: copy.headers }))))
+    .catch(() => {});
 }
 
 self.addEventListener('fetch', (event) => {

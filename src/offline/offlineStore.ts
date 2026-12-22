@@ -59,13 +59,41 @@ export async function storageInfo() {
   return { persisted, quota, usage };
 }
 
+// Big files (videos) are downloaded at most 2 at a time, so phones do not run out of memory.
+const BIG = 20 * 1024 * 1024;
+let bigActive = 0;
+const bigWaiters: Array<() => void> = [];
+async function bigSlot(size: number): Promise<() => void> {
+  if (size < BIG) return () => {};
+  while (bigActive >= 2) await new Promise<void>((r) => bigWaiters.push(r));
+  bigActive++;
+  return () => { bigActive--; bigWaiters.shift()?.(); };
+}
+
+/** Downloads one file completely and returns it ready to be stored. */
 async function fetchOne(f: OfflineFile, signal: AbortSignal): Promise<Response> {
-  const res = await fetch(f.u, { cache: 'no-store', headers: { [DOWNLOAD_HEADER]: '1' }, signal });
-  if (!res.ok) throw new Error(`${res.status} ${f.u}`);
-  // the host answers unknown paths with index.html (SPA) - that is a missing file, not the real one
-  const type = res.headers.get('Content-Type') || '';
-  if (type.includes('text/html') && !/\.html?$/i.test(f.u)) throw new Error(`not found ${f.u}`);
-  return res;
+  // a file that stops arriving is aborted and tried again (generous limit: at least ~50 KB/s)
+  const ctrl = new AbortController();
+  const stop = () => ctrl.abort();
+  signal.addEventListener('abort', stop);
+  const timer = setTimeout(stop, 60000 + f.s / 50);
+  const release = await bigSlot(f.s);
+  try {
+    const res = await fetch(f.u, { cache: 'no-store', headers: { [DOWNLOAD_HEADER]: '1' }, signal: ctrl.signal });
+    if (!res.ok) { res.body?.cancel().catch(() => {}); throw new Error(`${res.status} ${f.u}`); }
+    // the host answers unknown paths with index.html (SPA) - that is a missing file, not the real one
+    const type = res.headers.get('Content-Type') || '';
+    if (type.includes('text/html') && !/\.html?$/i.test(f.u)) { res.body?.cancel().catch(() => {}); throw new Error(`not found ${f.u}`); }
+    // Read the whole file first, then store it. Storing straight from the network stream can stall
+    // in Chrome on HTTP/2 hosts (Vercel, most CDNs).
+    const body = await res.blob();
+    if (f.s && body.size !== f.s) throw new Error(`incomplete ${f.u}`);
+    return new Response(body, { status: 200, headers: res.headers });
+  } finally {
+    clearTimeout(timer);
+    signal.removeEventListener('abort', stop);
+    release();
+  }
 }
 
 /** Downloads everything that is missing. Resumable: files already downloaded are skipped. */
