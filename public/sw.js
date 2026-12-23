@@ -36,12 +36,14 @@ async function saveShells() {
 self.addEventListener('install', (event) => event.waitUntil(saveShells().then(() => self.skipWaiting())));
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 
-// Cache key = origin + path (query strings such as ?ts=123 used by the 360 tours are ignored)
+// Cache key = origin + path (query strings such as ?ts=123 used by the 360 tours are ignored).
+// Every file is stored under this key, so lookups never need { ignoreSearch } - that option makes
+// the browser scan the whole cache (~1.5 s per file with ~11,000 files) instead of a direct lookup.
 const keyOf = (url) => url.origin + url.pathname;
 
 async function fromCache(url) {
   const cache = await caches.open(CACHE);
-  return cache.match(keyOf(url), { ignoreSearch: true, ignoreVary: true });
+  return cache.match(keyOf(url), { ignoreVary: true });
 }
 
 async function rangeResponse(cached, rangeHeader) {
@@ -77,7 +79,7 @@ function withTimeout(promise, ms) {
 async function cachedPage(url) {
   const cache = await caches.open(CACHE);
   // a real file (e.g. a 360 tour page /media/tours/x/index.html) - serve it as is
-  const exact = await cache.match(keyOf(url), { ignoreSearch: true });
+  const exact = await cache.match(keyOf(url), { ignoreVary: true });
   if (exact) return exact;
   const app = SUB_APPS.find((p) => url.pathname === p.slice(0, -1) || url.pathname.startsWith(p));
   const base = app || '/';
